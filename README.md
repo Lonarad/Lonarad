@@ -88,7 +88,7 @@ fuel:      coffee ☕ + late-night builds 🌙
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lonarad&show_icons=true&hide_border=true&bg_color=1a1a2e&title_color=ff8c42&icon_color=f09819&text_color=e6e6e6&rank_icon=github" alt="stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lonarad&layout=compact&hide_border=true&bg_color=1a1a2e&title_color=ff8c42&text_color=e6e6e6" alt="languages" />
 
-<img src="https://streak-stats.demolab.com?user=Lonarad&hide_border=true&background=1a1a2e&ring=ff8c42&fire=ff512f&currStreakLabel=ff8c42&sideLabels=f09819&currStreakNum=ffffff&sideNums=ffffff&dates=9a9a9a&stroke=333355" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=Lonarad&mode=daily&hide_border=true&background=1a1a2e&ring=ff8c42&fire=ff512f&currStreakLabel=ff8c42&sideLabels=f09819&currStreakNum=ffffff&sideNums=ffffff&dates=9a9a9a&stroke=333355" alt="streak" />
 
 </div>
 
